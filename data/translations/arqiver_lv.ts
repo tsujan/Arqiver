@@ -15,7 +15,7 @@
         <location filename="../../backends.cpp" line="876"/>
         <location filename="../../backends.cpp" line="882"/>
         <source>This file is a link but its target does not exist.</source>
-        <translation>Šis fails ir saite, bet tās mērķis nepastāv.</translation>
+        <translation>Šī datne ir saite, bet tās mērķis nepastāv.</translation>
     </message>
     <message>
         <location filename="../../backends.cpp" line="1302"/>
@@ -108,12 +108,12 @@ binary does not belong to libarchive.</source>
         <translation>Atstājiet tukšu, lai izmantotu noklusējumu.
 
 Brīdinājums: Arqiver nedarbosies, ja
-bināro failu nav veidojusi libarchive.</translation>
+bināro datni nav veidojusi libarchive.</translation>
     </message>
     <message>
         <location filename="../../pref.ui" line="153"/>
         <source>libarchive binary:</source>
-        <translation>libarchive binārais fails:</translation>
+        <translation>libarchive binārā datne:</translation>
     </message>
     <message>
         <location filename="../../pref.ui" line="38"/>
@@ -138,7 +138,7 @@ bināro failu nav veidojusi libarchive.</translation>
     <message>
         <location filename="../../pref.cpp" line="241"/>
         <source>Select libarchive binary</source>
-        <translation>Izvēlieties libarchive bināro failu</translation>
+        <translation>Izvēlieties libarchive bināro datni</translation>
     </message>
 </context>
 <context>
@@ -151,12 +151,12 @@ bināro failu nav veidojusi libarchive.</translation>
     <message>
         <location filename="../../mainWin.ui" line="106"/>
         <source>Filter Files...</source>
-        <translation>Filtrēt failus...</translation>
+        <translation>Filtrēt datnes...</translation>
     </message>
     <message>
         <location filename="../../mainWin.ui" line="129"/>
         <source>&amp;File</source>
-        <translation>&amp;Fails</translation>
+        <translation>&amp;Datne</translation>
     </message>
     <message>
         <location filename="../../mainWin.ui" line="140"/>
@@ -206,12 +206,12 @@ bināro failu nav veidojusi libarchive.</translation>
     <message>
         <location filename="../../mainWin.ui" line="228"/>
         <source>Add File(s)</source>
-        <translation>Pievienot failus</translation>
+        <translation>Pievienot datnes</translation>
     </message>
     <message>
         <location filename="../../mainWin.ui" line="233"/>
         <source>Remove File(s)</source>
-        <translation>Noņemt failus</translation>
+        <translation>Noņemt datnes</translation>
     </message>
     <message>
         <location filename="../../mainWin.ui" line="238"/>
@@ -301,7 +301,7 @@ bināro failu nav veidojusi libarchive.</translation>
     <message>
         <location filename="../../mainWin.cpp" line="323"/>
         <source>File</source>
-        <translation>Fails</translation>
+        <translation>Datne</translation>
     </message>
     <message>
         <location filename="../../mainWin.cpp" line="323"/>
@@ -393,7 +393,7 @@ bināro failu nav veidojusi libarchive.</translation>
     <message>
         <location filename="../../mainWin.cpp" line="465"/>
         <source>Some files have been modified.</source>
-        <translation>Daži faili ir mainīti.</translation>
+        <translation>Dažas datnes ir mainītas.</translation>
     </message>
     <message>
         <location filename="../../mainWin.cpp" line="466"/>
@@ -561,7 +561,7 @@ bināro failu nav veidojusi libarchive.</translation>
         <location filename="../../mainWin.cpp" line="697"/>
         <location filename="../../mainWin.cpp" line="698"/>
         <source>READ-ONLY: MS Windows Executable</source>
-        <translation>TIKAI LASĀMS: MS Windows izpildāmais fails</translation>
+        <translation>TIKAI LASĀMS: MS Windows izpildāmā datne</translation>
     </message>
     <message>
         <location filename="../../mainWin.cpp" line="699"/>
@@ -601,7 +601,7 @@ bināro failu nav veidojusi libarchive.</translation>
     <message>
         <location filename="../../mainWin.cpp" line="719"/>
         <source>Show All Files</source>
-        <translation>Rādīt visus failus</translation>
+        <translation>Rādīt visas datnes</translation>
     </message>
     <message>
         <location filename="../../mainWin.cpp" line="1068"/>
@@ -632,12 +632,12 @@ bināro failu nav veidojusi libarchive.</translation>
     <message>
         <location filename="../../mainWin.cpp" line="1138"/>
         <source>Encrypt the file list</source>
-        <translation>Šifrēt failu sarakstu</translation>
+        <translation>Šifrēt datņu sarakstu</translation>
     </message>
     <message>
         <location filename="../../mainWin.cpp" line="1139"/>
         <source>This will take effect after files/folders are added.</source>
-        <translation>Tas stāsies spēkā pēc failu/mapju pievienošanas.</translation>
+        <translation>Tas stāsies spēkā pēc datni/mapju pievienošanas.</translation>
     </message>
     <message>
         <location filename="../../mainWin.cpp" line="1210"/>
@@ -650,7 +650,7 @@ bināro failu nav veidojusi libarchive.</translation>
         <source>Some files will be overwritten.
 Do you want to continue?
 </source>
-        <translation>Daži faili tiks pārrakstīti.
+        <translation>Dažas datnes tiks pārrakstītas.
 Vai vēlaties turpināt?
 </translation>
     </message>
