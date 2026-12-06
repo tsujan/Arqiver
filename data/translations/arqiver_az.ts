@@ -515,7 +515,7 @@ aid deyilsə Arqiver işləməyəcək.</translation>
     <message>
         <location filename="../../mainWin.cpp" line="676"/>
         <source>READ-ONLY: Zstandard archive</source>
-        <translation>Yalnız  oxumaq üçün: Zstandart arxiv</translation>
+        <translation>Yalnız oxumaq üçün: Zstandart arxiv</translation>
     </message>
     <message>
         <location filename="../../mainWin.cpp" line="685"/>
