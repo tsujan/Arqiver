@@ -533,7 +533,7 @@ bināro datni nav veidojusi libarchive.</translation>
         <location filename="../../mainWin.cpp" line="689"/>
         <location filename="../../mainWin.cpp" line="690"/>
         <source>READ-ONLY: ISO Image</source>
-        <translation>TIKAI LASĀMS: ISO attēls</translation>
+        <translation>TIKAI LASĀMS: ISO tēls</translation>
     </message>
     <message>
         <location filename="../../mainWin.cpp" line="691"/>
