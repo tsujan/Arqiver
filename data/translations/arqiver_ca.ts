@@ -34,7 +34,7 @@
         <location filename="../../backends.cpp" line="1345"/>
         <location filename="../../backends.cpp" line="1432"/>
         <source>Modification Finished</source>
-        <translation>Modificació finalitzada</translation>
+        <translation>Modificació acabada</translation>
     </message>
     <message>
         <location filename="../../backends.cpp" line="1366"/>
@@ -318,7 +318,7 @@ el binari no pertany a la libarchive.</translation>
         <location filename="../../mainWin.cpp" line="840"/>
         <location filename="../../mainWin.cpp" line="884"/>
         <source>Opening Archive...</source>
-        <translation>S&apos;està obrint l&apos;arxiu...</translation>
+        <translation>S&apos;obre l&apos;arxiu...</translation>
     </message>
     <message>
         <location filename="../../mainWin.cpp" line="769"/>
@@ -363,7 +363,7 @@ el binari no pertany a la libarchive.</translation>
         <location filename="../../mainWin.cpp" line="1254"/>
         <location filename="../../mainWin.cpp" line="1260"/>
         <source>Adding Items...</source>
-        <translation>S&apos;estan afegint els elements...</translation>
+        <translation>S&apos;afegeixen els elements...</translation>
     </message>
     <message>
         <location filename="../../mainWin.cpp" line="995"/>
@@ -375,7 +375,7 @@ el binari no pertany a la libarchive.</translation>
     <message>
         <location filename="../../mainWin.cpp" line="1014"/>
         <source>Removing Items...</source>
-        <translation>S&apos;estan suprimint els elements...</translation>
+        <translation>Se suprimeixen elements...</translation>
     </message>
     <message>
         <location filename="../../mainWin.cpp" line="1217"/>
@@ -383,7 +383,7 @@ el binari no pertany a la libarchive.</translation>
         <location filename="../../mainWin.cpp" line="1323"/>
         <location filename="../../mainWin.cpp" line="1337"/>
         <source>Extracting...</source>
-        <translation>S&apos;està extraient...</translation>
+        <translation>S&apos;extreu...</translation>
     </message>
     <message>
         <location filename="../../mainWin.cpp" line="1058"/>
